@@ -4,7 +4,7 @@ import {useEffect, useRef, useState } from 'react';
 
 const playlist = [
     {title: 'OMG - New Jeans', file: 'omg.mp3'},
-    {title: 'Attention - New Jeans', file: ''},
+    {title: 'Attention - New Jeans', file: 'attention.mp3'},
     {title: 'All I Did Was Dream of You - beabadoobee feat. The Marías', file: 'allididwasdreamofyou.mp3'},
     {title: 'Not Cute Anymore - ILLIT', file: 'notcuteanymore.mp3'},
     {title: 'Get Up - New Jeans', file: 'getup.mp3'},

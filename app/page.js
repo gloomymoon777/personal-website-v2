@@ -1,7 +1,11 @@
 import Link from 'next/link';
+import Nav from './components/Nav'
+// for home/about page
 import Clock from './components/Clock'
 import Date from './components/Date'
 import Music from './components/Music'
+
+
 
 const art = `
 
@@ -16,7 +20,7 @@ const art = `
 
 export default function Home() {
   return (  
-    <div className="about-main">
+    <div className="main-main">
       <section className="container-header">
           <div className="header head-left">
             <b>LOCAL TIME - </b> 
@@ -34,12 +38,7 @@ export default function Home() {
       <section className="container-main">
         {/* left column */}
         <div className="container-left"> 
-          <nav className="nav-main">
-            <Link href="/" className="active">home</Link>
-            <Link href="/log">log</Link>
-            <Link href="/notes-app">notes app</Link>
-            <Link href="/other">other</Link>
-          </nav>
+          <Nav />
 
           <main className="card main-box">
             <div className= "card-header">

@@ -1,0 +1,143 @@
+
+
+.reciept {
+    background-color: #fbfbfa;
+    border: 1.8px solid #72868c;
+    box-shadow: 6px 6px 0 rgba(99, 111, 121, 0.8);
+    width: 350px;
+    max-height: 670px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-items: center;
+    box-sizing: border-box;
+    padding-top: 23px;
+    gap: 10px;
+    overflow-y: auto;
+}
+
+.reciept p {
+    font-size: 14px;
+}
+
+.reciept ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.reciept ul button {
+    display: flex;
+    gap: 12px;
+    width: 100%;
+}
+
+.reciept ul button span:first-child {
+    flex: 1;
+    min-width: 0;
+    text-align: left;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.reciept ul button span:last-child {flex-shrink: 0;}
+.reciept ul {border-top: 1.5px dashed #72868c; padding-top: 15px}
+
+
+.rightcol {
+    width: 500px;
+    gap: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.row {
+    display: flex; justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.totals {
+    border-top: 1.5px dashed #72868c; 
+    padding-top: 8px;
+}
+
+.grand {border-top: 1.7px solid #72868c; border-bottom: 1.5px dashed #72868c; padding-top: 8px; padding-bottom: 5px; margin: 0;}
+
+.logbutton {
+    border: none;
+    background: none;
+    font: inherit;
+    justify-items: left;
+    color: #374653;
+    margin-bottom: 5px;
+}
+
+.logbutton span:first-child {
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+
+.previewlog {
+    padding: 20px;
+    border: 1.8px dashed #72868c;
+    padding-top: 23px;
+    background-color: #fbfbfac0;
+}
+
+.previewbar {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    justify-items: center;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+.previewbar > div:nth-child(2) {
+    flex: 1;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.previewbar h1 {
+    line-height: 1;
+    font-size: 56px;
+    margin: 0;
+}
+
+.previewleftright {
+    display: flex;
+    gap: 5px;
+}
+
+.date {
+    width: 130px;
+}
+
+.button {
+    font: inherit;
+    background: none;
+    border: none;
+}
+
+.button:hover {
+    color: rgba(72, 103, 126, 0.8);
+}
+
+.barcode {
+    height: 60px;
+    width: 75%;
+    margin: 20px auto 0;
+    background: repeating-linear-gradient(90deg,
+        #72868c 0 3px, transparent 3px 5px, #72868c 5px 6px, transparent 6px 10px,
+        #72868c 10px 15px, transparent 15px 17px
+    );
+}
+
+.center {
+    text-align: center;
+    margin: 0;
+}
