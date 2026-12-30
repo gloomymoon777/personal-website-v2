@@ -1,5 +1,7 @@
-
 import Link from 'next/link';
+import Clock from './components/Clock'
+import Date from './components/Date'
+import Music from './components/Music'
 
 const art = `
 
@@ -12,14 +14,13 @@ const art = `
 
 `
 
-
 export default function Home() {
   return (  
     <div className="about-main">
       <section className="container-header">
           <div className="header head-left">
             <b>LOCAL TIME - </b> 
-            <p id="local-time">4:27am</p>
+            <Clock />
           </div>
                     
           <h1>isa's archive</h1>
@@ -127,9 +128,7 @@ export default function Home() {
 
                   <div className="dashboard-right">
                     <div className="date-widget">
-                    <span className="day-number" id="day-number">#</span>
-                    <p className="day-name" id="day-name">loading..</p>
-                    <p className="day-name" id="month-year">loading...</p>
+                    <Date/>
                     <div className="weather-icons" style={{fontSize: '30px'}}> ☼ ☂ </div>
                     <pre style={{ fontFamily: 'monospace', fontSize: '10px', lineHeight: '12px'}}>{art}</pre>
                                 
@@ -142,7 +141,7 @@ export default function Home() {
             <section className="right-bottom">
               <div className="spiral-end">
                 <div className="mini-card arrow">
-                  <a className="arrow-a" href="https://open.spotify.com/playlist/3L5ntruFio4dKZOepFvTXk" target="_blank">
+                  <a className="arrow-a" href="https://www.youtube.com/watch?v=OVdbaayfvDA" target="_blank">
                     <img src="/assets/arrow-transparent.png" alt="arrow" className="arrow-img" />
                   </a>
                 </div>
@@ -155,20 +154,10 @@ export default function Home() {
               <div className="card music-box">
                 <h2>now playing ..</h2>
                   <div className="computer-graphic">
-                    <image src="/assets/cd.jpg" alt="computer" className="computer" /> {/* TODO wrong name + confusing */}
+                    <img src="/assets/cd.jpg" alt="computer" className="computer" /> {/* TODO wrong name + confusing */}
                   </div>
                   
-                  <div className ="song-info">
-                    <p id="track-title">song title</p>
-                  </div>
-
-                  <div className="music-controls">
-                    <button id="prev-button">⏮</button> {/* todo replace these with better icons */}
-                    <button id="play-button">⏸</button>
-                    <button id="next-button">⏭</button>
-                  </div>
-                  
-                  <audio id="music"></audio>
+                  <Music />
               </div>
 
               <div className="chinese-text">
