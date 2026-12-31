@@ -1,7 +1,7 @@
 
 export const logs = [
-    {date: '12/29/26', time: '18:29', title: 'titled', text: 'text entry'},
-    {date: '12/29/26', time: '10:50', title: 'thoughts as a girl', text: 'my goal is to never depend on a man ever'},
-    {date: '12/10/26', time: '17:10', text: 'my pixel in the nancy roman telescope is the color of dihhhh'},
-    {date: '12/05/26', time: '2:50', text: 'why am i still studying for my freaking test ughhhh ehaklfjadklfjaewlkrajlkdfajdflkaewkrajew ok random text here'}
+    {date: '12/30/26', time: '11:45', title: 'log reciept\'s birth', text: 
+        "its alive! it looks kind of lifeless rn so i will need to add pictures and other moving parts but i feel like its so cute hehe. im planning for this to just be short thoughts bc i realized its not really good for long rants unless i get it on some blogging service and NOT me typing ts in vs freaking code . i cant even press enter wtf,,  anyway this is supposed to be an alternative to the discord dm with only me in it (aka me talking to myself) because i dont want my data stolen!! actually wait maybe ill just put each day's logs on the same preview ? am i smart or am  i smart ..  okay ill update later and see what happens!! "
+    },
+    
 ];

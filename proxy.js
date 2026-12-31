@@ -2,6 +2,9 @@
 import { NextResponse } from 'next/server';
 
 export async function proxy(request) {
+    if (['/pond.js', '/login.css'].includes(request.nextUrl.pathname)) return NextResponse.next();
+    
+
     if (!process.env.SITE_PASSWORD) {
         return new Response('login in construction, try later', {status: 500});
     }
@@ -10,6 +13,7 @@ export async function proxy(request) {
 
     //show page if alr logged 
     if (request.cookies.get('auth')?.value === token) return NextResponse.next();
+
     // pass form
     if (request.method === 'POST') {
         const form = await request.formData();
@@ -23,36 +27,15 @@ export async function proxy(request) {
             });
             return response;
         }
-        return loginPage('wrong, try again..')
+        const url = new URL(request.url);
+        url.searchParams.set('wrong', '1');
+        return NextResponse.redirect(url, 303);
     }
 
-    return loginPage();
+    return NextResponse.rewrite(new URL('/login.html', request.url));
 }
 
 async function hash(text) {
     const bytes = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(text));
     return [...new Uint8Array(bytes)].map(b => b.toString(16).padStart(2, '0')).join('');
-}
-
-function loginPage(message = '') {
-    return new Response(`
-        <!DOCTYPE html>
-        <html lang = "en">
-        <head>
-            <meta charset = "UTF-8">
-            <meta name = "viewport" content = "width=device-width, initial-scale=1">
-            <title> isa's archive </title>
-        </head>
-        <body style="font-family:sans-serif; text-align: center; padding-top: 30vh;">
-        <h1>isa's archive</h1>
-        <form method="POST">
-            <input type="password" name="password" placeholder = "password" required autofocus>
-            <button>enter</button>
-        </form> 
-        <p> ${message} </p>
-        </body>
-        </html>`, {
-            status: 401, headers: {'Content-Type': 'text/html; charset=UTF-8', 'Cache-Control': 'no-store'}
-        });
-    
 }

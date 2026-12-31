@@ -60,6 +60,8 @@
 .totals {
     border-top: 1.5px dashed #72868c; 
     padding-top: 8px;
+    margin: 0;
+    color:#9ba1a3;
 }
 
 .grand {border-top: 1.7px solid #72868c; border-bottom: 1.5px dashed #72868c; padding-top: 8px; padding-bottom: 5px; margin: 0;}
@@ -85,6 +87,7 @@
     border: 1.8px dashed #72868c;
     padding-top: 23px;
     background-color: #fbfbfac0;
+    max-height: 495px;
 }
 
 .previewbar {
@@ -128,9 +131,9 @@
 }
 
 .barcode {
-    height: 60px;
-    width: 75%;
-    margin: 20px auto 0;
+    height: 40px;
+    width: 70%;
+    align-self: center;
     background: repeating-linear-gradient(90deg,
         #72868c 0 3px, transparent 3px 5px, #72868c 5px 6px, transparent 6px 10px,
         #72868c 10px 15px, transparent 15px 17px
